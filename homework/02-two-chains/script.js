@@ -19,7 +19,7 @@ Promise.resolve()
   .then(() => order.push("5"));
 
 // Write your prediction: the labels in the order they run.
-const prediction = [];
+const prediction = ["1","4","2","5","3"];
 
 setTimeout(() => {
   console.log(prediction.join(" ") === order.join(" ") ? "Correct!" : "Wrong. Think about the order and try again.");

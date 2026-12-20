@@ -21,7 +21,7 @@ setTimeout(() => order.push("timeout 250"), 250);
 setTimeout(() => order.push("timeout 0"), 0);
 
 // Write your prediction: the labels in the order they run.
-const prediction = [];
+const prediction = ["timeout 0","interval 1","interval 2","timeout 250","interval 3"];
 
 setTimeout(() => {
   console.log(prediction.join(" ") === order.join(" ") ? "Correct!" : "Wrong. Think about the order and try again.");

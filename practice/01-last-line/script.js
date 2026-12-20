@@ -10,5 +10,5 @@
 // B
 
 console.log("A");
-console.log("B");
+setTimeout(()=> console.log("B"),0) 
 console.log("C");

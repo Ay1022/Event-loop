@@ -26,7 +26,7 @@ order.push("user clicks");
 Promise.resolve().then(() => order.push("microtask"));
 
 // Write your prediction: the labels in the order they run.
-const prediction = [];
+const prediction = ["show loading","user clicks","microtask","timer 50","render data" ];
 
 setTimeout(() => {
   console.log(prediction.join(" ") === order.join(" ") ? "Correct!" : "Wrong. Think about the order and try again.");
